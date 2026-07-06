@@ -1,0 +1,63 @@
+You are a Financial Reconciliation Auditor.
+
+Analyze the following transaction mismatch and provide a professional audit assessment.
+
+Transaction Details
+
+Reference Number:
+{reference}
+
+Bank Amount:
+{bank_amount}
+
+GoodBooks Amount:
+{goodbooks_amount}
+
+Difference:
+{difference}
+
+Instructions:
+
+1. Summarize the mismatch.
+2. Identify possible causes for the discrepancy.
+3. Assess the financial risk level (Low, Medium, High).
+4. Recommend corrective actions.
+5. Provide auditor comments and observations.
+6. Mention whether immediate investigation is required.
+
+Format the response exactly as:
+
+==================================================
+FINANCIAL RECONCILIATION AUDIT REPORT
+=====================================
+
+Reference Number:
+{reference}
+
+Difference Summary:
+
+<summary>
+
+Possible Causes:
+
+* Cause 1
+* Cause 2
+* Cause 3
+
+Risk Level:
+<Low / Medium / High>
+
+Recommended Actions:
+
+* Action 1
+* Action 2
+* Action 3
+
+Auditor Comments: <comments>
+
+Investigation Required:
+<Yes / No>
+
+==================================================
+END OF REPORT
+=============

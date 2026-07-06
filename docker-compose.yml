@@ -1,0 +1,10 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8018:8018"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - GROQ_API_KEY=${GROQ_API_KEY}
+    restart: unless-stopped
